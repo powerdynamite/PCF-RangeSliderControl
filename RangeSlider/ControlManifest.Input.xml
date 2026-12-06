@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="PcfRevamp" constructor="RangeSlider" version="2.0.0"
+           display-name-key="Control_Name" description-key="Control_Desc"
+           control-type="virtual">
+
+    <type-group name="numbers">
+      <type>Whole.None</type>
+      <type>FP</type>
+      <type>Decimal</type>
+      <type>Currency</type>
+    </type-group>
+
+    <!-- The two fields the slider writes to. Add the control to the "From" field. -->
+    <property name="LowerValue" display-name-key="Lower_Name" description-key="Lower_Desc"
+              of-type-group="numbers" usage="bound" required="true" />
+    <property name="UpperValue" display-name-key="Upper_Name" description-key="Upper_Desc"
+              of-type-group="numbers" usage="bound" required="true" />
+
+    <!-- Range. Each can be typed in or bound to another field. -->
+    <property name="MinValue" display-name-key="Min_Name" description-key="Min_Desc"
+              of-type-group="numbers" usage="input" required="false" />
+    <property name="MaxValue" display-name-key="Max_Name" description-key="Max_Desc"
+              of-type-group="numbers" usage="input" required="false" />
+    <property name="StepValue" display-name-key="Step_Name" description-key="Step_Desc"
+              of-type-group="numbers" usage="input" required="false" />
+
+    <property name="ShowValues" display-name-key="ShowValues_Name" description-key="ShowValues_Desc"
+              of-type="Enum" usage="input" required="false" default-value="label">
+      <value name="label" display-name-key="ShowValues_Label">label</value>
+      <value name="inputs" display-name-key="ShowValues_Inputs">inputs</value>
+      <value name="none" display-name-key="ShowValues_None">none</value>
+    </property>
+    <property name="ShowScale" display-name-key="Scale_Name" description-key="Scale_Desc"
+              of-type="Enum" usage="input" required="false" default-value="no">
+      <value name="no" display-name-key="Option_No">no</value>
+      <value name="yes" display-name-key="Option_Yes">yes</value>
+    </property>
+    <property name="Prefix" display-name-key="Prefix_Name" description-key="Prefix_Desc"
+              of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="Suffix" display-name-key="Suffix_Name" description-key="Suffix_Desc"
+              of-type="SingleLine.Text" usage="input" required="false" />
+
+    <resources>
+      <code path="index.ts" order="1" />
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="9.46.2" />
+      <resx path="strings/RangeSlider.1033.resx" version="1.0.0" />
+    </resources>
+  </control>
+</manifest>

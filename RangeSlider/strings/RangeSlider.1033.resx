@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+    <data name="Control_Name" xml:space="preserve"><value>Range Slider</value></data>
+  <data name="Control_Desc" xml:space="preserve"><value>A two-handle slider that sets a From and To number field, such as a price or age range. Revamp of the Range Slider Control by Oleksandr Olashyn.</value></data>
+  <data name="Lower_Name" xml:space="preserve"><value>From field</value></data>
+  <data name="Lower_Desc" xml:space="preserve"><value>The number field that stores the lower end of the range. Add the control to this field.</value></data>
+  <data name="Upper_Name" xml:space="preserve"><value>To field</value></data>
+  <data name="Upper_Desc" xml:space="preserve"><value>The number field that stores the upper end of the range.</value></data>
+  <data name="Min_Name" xml:space="preserve"><value>Minimum</value></data>
+  <data name="Min_Desc" xml:space="preserve"><value>Lowest value on the slider. Type a number or bind a field. Default 0.</value></data>
+  <data name="Max_Name" xml:space="preserve"><value>Maximum</value></data>
+  <data name="Max_Desc" xml:space="preserve"><value>Highest value on the slider. Type a number or bind a field. Default 100.</value></data>
+  <data name="Step_Name" xml:space="preserve"><value>Step</value></data>
+  <data name="Step_Desc" xml:space="preserve"><value>The handles move in steps of this size, e.g. 5 or 0.5. Default 1.</value></data>
+  <data name="ShowValues_Name" xml:space="preserve"><value>Show values</value></data>
+  <data name="ShowValues_Desc" xml:space="preserve"><value>How the selected range is shown: as text above the slider, as number boxes you can type in, or not at all.</value></data>
+  <data name="ShowValues_Label" xml:space="preserve"><value>Text label</value></data>
+  <data name="ShowValues_Inputs" xml:space="preserve"><value>Number boxes</value></data>
+  <data name="ShowValues_None" xml:space="preserve"><value>Hidden</value></data>
+  <data name="Scale_Name" xml:space="preserve"><value>Show scale</value></data>
+  <data name="Scale_Desc" xml:space="preserve"><value>Show tick marks and the minimum and maximum under the slider.</value></data>
+  <data name="Option_Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="Option_No" xml:space="preserve"><value>No</value></data>
+  <data name="Prefix_Name" xml:space="preserve"><value>Prefix</value></data>
+  <data name="Prefix_Desc" xml:space="preserve"><value>Text shown before each value, for example $. Leave empty for none.</value></data>
+  <data name="Suffix_Name" xml:space="preserve"><value>Suffix</value></data>
+  <data name="Suffix_Desc" xml:space="preserve"><value>Text shown after each value, for example kg or years. Leave empty for none.</value></data>
+  <data name="Aria_From" xml:space="preserve"><value>From</value></data>
+  <data name="Aria_To" xml:space="preserve"><value>To</value></data>
+</root>
